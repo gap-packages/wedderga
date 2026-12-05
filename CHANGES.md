@@ -1,5 +1,14 @@
 This file describes changes in the Wedderga package.
 
+## 4.12.2 (2026-12-05)
+
+- Fix wrong results when the character table of a group orders its conjugacy
+  classes differently from the group, or `Irr` does not start with the
+  trivial character, as with the CCTab package. This affected
+  `WedderburnDecomposition`, `SimpleAlgebraByCharacter`,
+  `GaloisRepsOfCharacters`, `DefectGroupsOfPBlock` and
+  `LocalIndicesOfCyclotomicAlgebra` (#114)
+
 ## 4.12.1 (2026-08-18)
 
 - Make `DefiningGroupOfCyclotomicAlgebra` work without the SmallGrp package
