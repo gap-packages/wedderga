@@ -20,7 +20,8 @@ jobs:
   # The CI test job
   test:
     name: ${{ matrix.gap-version }}
-    runs-on: ubuntu-latest
+    # guava 3.13, bundled with GAP 4.9.1, does not compile with GCC 15 (C23)
+    runs-on: ${{ matrix.gap-version == 'minimal' && 'ubuntu-24.04' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
