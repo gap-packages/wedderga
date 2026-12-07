@@ -17,8 +17,8 @@ SetPackageInfo( rec(
 PackageName    := "Wedderga",
 Subtitle       := Concatenation( [
                   "Wedderburn Decomposition of Group Algebras" ] ),
-Version        := "4.12.1",
-Date           := "18/08/2026", # dd/mm/yyyy format
+Version        := "4.12.2",
+Date           := "05/12/2026", # dd/mm/yyyy format
 License        := "GPL-2.0-or-later",
 
 SourceRepository := rec(
