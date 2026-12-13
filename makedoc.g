@@ -6,8 +6,20 @@ if fail = LoadPackage("AutoDoc", "2022.07.10") then
 fi;
 
 AutoDoc(rec(
-    autodoc := true,
+    scaffold := rec(
+        TitlePage := false,
+        includes := [
+            "intro.xml",
+            "decomp.xml",
+            "SSP.xml",
+            "idempot.xml",
+            "crossed.xml",
+            "auxiliar.xml",
+            "div-alg.xml",
+            "applications.xml",
+            "theory.xml",
+        ],
+        bib := "manualbib.xml",
+    ),
     extract_examples := true,
-    gapdoc := rec( main := "manual.xml", ),
-    scaffold := rec( MainPage := false, TitlePage := false ),
 ));
