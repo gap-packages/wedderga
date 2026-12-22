@@ -70,7 +70,7 @@ gap> Length(pciFG);
          No claim is made on the idempotents being central or primitive.
          <P/>
          
-         Note that the if a non-zero element <M>t</M> of <A>R</A> 
+         Note that if a non-zero element <M>t</M> of <A>R</A> 
          appears in two different positions of <A>list</A> 
          then the output is <K>false</K>, and that the list <A>list</A>
          must not contain zeroes.

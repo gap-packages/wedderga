@@ -255,7 +255,7 @@ The numerical information displayed by
   <Display>
   B = &QQ; (\xi|\xi^3=1)[g | \xi^g = \xi^2 = \xi^{-1}, g^2 = 1].
   </Display>
-Both <M>A</M> and <M>B</M> are quaternion algebras over its centre which is
+Both <M>A</M> and <M>B</M> are quaternion algebras over their centre which is
 <M>&QQ; (\xi+\xi^{-1})</M> and the former is equal to <M>&QQ; (\sqrt{2})</M> and 
 <M>&QQ;</M> respectively. <P/>  
 
@@ -293,7 +293,7 @@ gap> WedderburnDecompositionInfo( GroupRing( CF(3), SmallGroup(48,15) ) );
 
 
 In some cases some of the first entries of the output of 
-<Ref Attr="WedderburnDecompositionInfo" /> are not integers and so the correspoding
+<Ref Attr="WedderburnDecompositionInfo" /> are not integers and so the corresponding
 <E>Wedderburn components</E> (<Ref Sect="WedDec" />) are given as 
 "fractional matrix algebras" of <E>cyclotomic algebras</E> 
 (<Ref Sect="Cyclotomic" />). 
@@ -365,7 +365,7 @@ the usage of "ad hoc" arguments.
         (<Ref Sect="Semisimple" />) over a finite group <M>G</M> and the 
         second input should be an irreducible character of <M>G</M>.<P/>
         
-        The output is a matrix algebra of a <E>cyclotomic algebras</E> 
+        The output is a matrix algebra of a <E>cyclotomic algebra</E> 
         (<Ref Sect="Cyclotomic" />) which is isomorphic to the unique
         <E>Wedderburn component</E> (<Ref Sect="WedDec" />) 
         <M>A</M> of <A>FG</A> such that <M>\chi(A)\ne 0</M>.
@@ -548,7 +548,7 @@ gap> SimpleAlgebraByStrongSP( FG, K, H, 1 );
         (<Ref Sect="SSPDef" />) of <M>G</M>. 
         It returns the numerical information describing the Wedderburn component 
         (<Ref Sect="NumDesc" />) of the rational group algebra <A>QG</A> 
-        realized by a the strong Shoda pair (<A>K</A>,<A>H</A>). <P/>
+        realized by the strong Shoda pair (<A>K</A>,<A>H</A>). <P/>
         
         In the four-argument version the first input is a semisimple finite 
         group algebra <A>FG</A>, <A>(K,H)</A> is a strong Shoda pair of 
