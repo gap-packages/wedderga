@@ -115,7 +115,7 @@ groups over finite fields and over subfields of finite cyclotomic extensions of 
 It also contains functions that produce the primitive central idempotents 
 of semisimple group algebras and  a  complete  set  of  orthogonal  primitive 
 idempotents.
-Other functions of &Wedderga; allow to construct crossed products over
+Other functions of &Wedderga; allow one to construct crossed products over
 a group with coefficients in an associative ring with identity and the
 multiplication determined by a given action and twisting.
 
@@ -145,10 +145,10 @@ multiplication determined by a given action and twisting.
 </Copyright>
 <Acknowledgements>
 We all are very grateful to Steve Linton for communicating the package and to
-the referee for careful testing &Wedderga; and useful suggestions. Also we 
+the referee for careful testing of &Wedderga; and useful suggestions. Also we 
 acknowledge very much the members of the &GAP; team: Thomas Breuer, 
 Alexander Hulpke, Frank L&#252;beck and many other colleagues 
-for helpful comments and advise. We would like also to thank Thomas Breuer 
+for helpful comments and advice. We would like also to thank Thomas Breuer 
 for the code of <C>PrimitiveCentralIdempotentsByCharacterTable</C> for 
 rational group algebras.<P/> 
 <P/>

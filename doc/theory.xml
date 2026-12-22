@@ -46,7 +46,7 @@ over a division ring.
 <P/>
  
 By Maschke's Theorem, if <M>G</M> is a finite group then the group algebra 
-<M>FG</M> is semisimple if and only the characteristic of the coefficient 
+<M>FG</M> is semisimple if and only if the characteristic of the coefficient 
 field <M>F</M> does not divide the order of <M>G</M>.
 <P/>
 
@@ -98,7 +98,7 @@ size of the matrices and the size of the finite field.
 In the zero characteristic case each Wedderburn component <M>A</M> is <E>Brauer equivalent</E> (<Ref Sect="Brauer"/>)
 to a <E>cyclotomic algebra</E> (<Ref Sect="Cyclotomic" />) 
 and therefore <M>A</M> is a 
-(possibly fractional) matrix algebra over <E>cyclotomic algebra</E> 
+(possibly fractional) matrix algebra over a <E>cyclotomic algebra</E> 
 and can be described numerically in one of the following three forms:
   <Display>
   [n,K],
@@ -128,7 +128,7 @@ algebra <M>C</M> for some <M>n</M> and therefore <M>D</M> can be described
 as <M>M_{1/n}(C)</M> (see last Example in <Ref Attr="WedderburnDecomposition" />).
 <P/> 
 
-The main algorithm of &Wedderga; is based on a computational oriented proof of the 
+The main algorithm of &Wedderga; is based on a computationally oriented proof of the 
 Brauer-Witt Theorem due to Olteanu <Cite Key="O" /> which uses previous work by Olivieri, 
 del Río and Simón <Cite Key="ORS" /> (see also <Cite Key="OR" /> ) for rational group 
 algebras of <E>strongly monomial groups</E> (<Ref Sect="StMon" />). The algorithms
@@ -173,7 +173,7 @@ The map <M>\chi \mapsto A_F(\chi)</M> defines a surjective map from the set of i
 <P/>
 
 Equivalently, the map <M>\chi \mapsto e_F(\chi)</M> defines a surjective map from the set of irreducible characters 
-of <M>G</M> (in an algebraic closure of <M>F</M>) onto the set of primitive central idempontents of <M>FG</M>. <P/>
+of <M>G</M> (in an algebraic closure of <M>F</M>) onto the set of primitive central idempotents of <M>FG</M>. <P/>
 
 If the irreducible character <M>\chi</M> of <M>G</M> takes values in <M>F</M> then 
   <Display>
@@ -695,7 +695,7 @@ of <M>G</M> are said to be <E>equivalent</E> if they are equivalent
   
   If <M>G</M> is a normally monomial group (<Ref Sect="NorMon" />), then the set of 
   primitive central idempotents of the rational group algebra realized by strong
-  Shoda pairs of <M>G</M> is same as the one realized by extremely strong 
+  Shoda pairs of <M>G</M> is the same as the one realized by extremely strong 
   Shoda pairs of <M>G</M> <Cite Key="BM14" />. The algorithm to compute a
   complete irredundant set of extremely strong Shoda pairs of <M>G</M> has been
 explained in <Cite Key="BM16" />. 
@@ -710,7 +710,7 @@ explained in <Cite Key="BM16" />.
 <Heading>Strongly monomial characters and strongly monomial groups</Heading>
 
 <Index Key="SMCh">strongly monomial character</Index>
-Let <M>G</M> be a finite group an <M>\chi</M> an irreducible character of <M>G</M>.<P/>
+Let <M>G</M> be a finite group and <M>\chi</M> an irreducible character of <M>G</M>.<P/>
 
 One says that <M>\chi</M> is <E>strongly monomial</E> if there is a <E>strong Shoda pair</E> (<Ref Sect="SSPDef"/>)
 <M>(K,H)</M> of <M>G</M> and a linear character <M>\theta</M> of <M>K</M> of <M>G</M> with kernel <M>H</M> 
@@ -721,7 +721,7 @@ The group <M>G</M> is <E>strongly monomial</E>
 if every irreducible character of <M>G</M> is 
 strongly monomial. <P/>
 
-Strong Shoda pairs where firstly introduced by Olivieri, del Río and Simón who proved that 
+Strong Shoda pairs were firstly introduced by Olivieri, del Río and Simón who proved that 
 every abelian-by-supersolvable group is strongly monomial  <Cite Key="ORS" />.
 The algorithm to compute the Wedderburn decomposition of rational group algebras for strongly monomial groups
 was explained in <Cite Key="OR" />. 
@@ -768,15 +768,15 @@ coprime to the order of <M>G</M>. <P/>
 <Index>cyclotomic class</Index>
 Given a positive integer <M>n</M>, coprime to <M>q</M>, 
 the <M>q</M>-<E>cyclotomic classes</E> modulo <M>n</M> are 
-the set of residue classes module <M>n</M> of the form
+the set of residue classes modulo <M>n</M> of the form
   <Display>
   \{i,iq,iq^2,iq^3, \dots \}
   </Display>
-The <M>q</M>-cyclotomic classes module <M>n</M> form a partition of the set of residue classes module <M>n</M>. <P/>
+The <M>q</M>-cyclotomic classes modulo <M>n</M> form a partition of the set of residue classes modulo <M>n</M>. <P/>
 
 <Index>generating cyclotomic class</Index>
-A <E>generating cyclotomic class </E> module <M>n</M> is a cyclotomic class containing 
-a generator of the additive group of residue classes module <M>n</M>, or equivalently 
+A <E>generating cyclotomic class </E> modulo <M>n</M> is a cyclotomic class containing 
+a generator of the additive group of residue classes modulo <M>n</M>, or equivalently 
 formed by integers coprime to <M>n</M>. <P/>
 
 Let <M>(K,H)</M> be a strong Shoda pair (<Ref Sect="SSPDef" />) 
@@ -803,7 +803,7 @@ strong Shoda pair <M>(K,H)</M> of the group <M>G</M> and the cyclotomic class <M
 
 If <M>G</M> is <E>strongly monomial</E> (<Ref Sect="StMon" />) then every primitive central idempotent of <M>FG</M> 
 is realizable by some <E>strong Shoda pair</E> (<Ref Sect="SSPDef"/>) of <M>G</M> and some cyclotomic class <M>C</M> 
-<Cite Key="BR" />. As in the zero characteristic case, this explain how to compute the <E>Wedderburn decomposition</E> 
+<Cite Key="BR" />. As in the zero characteristic case, this explains how to compute the <E>Wedderburn decomposition</E> 
 (<Ref Sect="WedDec" />) of <M>FG</M> for a finite semisimple algebra of a strongly monomial group 
 (see <Cite Key="BR" /> for details). 
 

@@ -7,10 +7,10 @@
 The title "Wedderga" stands for "Wedderburn decomposition of group algebras". 
 This is a  GAP package  to compute  the simple components  of the  Wedderburn 
 decomposition  of  semisimple  group algebras.  So the main functions  of the 
-package returns  a list of simple algebras  whose direct sum is isomorphic to 
+package return  a list of simple algebras  whose direct sum is isomorphic to 
 the group algebra given as input.
 
-The methods implemented by the package  produces the Wedderburn decomposition 
+The methods implemented by the package  produce the Wedderburn decomposition 
 of a group algebra FG provided  G is a finite group and  F is either a finite 
 field  of  characteristic coprime with  the order of G,  or an abelian number 
 field (i.e. a subfield of a finite cyclotomic extension of the rationals).
